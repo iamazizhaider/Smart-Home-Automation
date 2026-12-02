@@ -14,10 +14,7 @@
 	duty cycle of each load is displayed on the UART terminal along with the intensity of light and temperature as measured by LDR 
 	Sensor Module and LM35 Precision Centigrade Temperature Sensors respectively.
 	
-	Team Members:  
-	Aziz Haider			2020-EE-172C
-	Arooj Fatima		2020-EE-152C
-	Subhan Mansoor 	2020-EE-175C
+	Author: Aziz Haider
 ******************************************************************************/
 
 
@@ -250,7 +247,7 @@ int main ( void )
 	
 	//Print a welcome message on UART0 (Putty Terminal)
 	OutCRLF();	//Go to the beginning of the next line
-	sprintf(intro,"Welcome to Smart Home Automation System\nDesigned by Arooj Fatima, Aziz Haider, and Subhan Mansoor\n");
+	sprintf(intro,"Welcome to Smart Home Automation System\nDesigned by Aziz Haider\n");
 	UART_0_OutString(intro);
 	
 	while (1) 
